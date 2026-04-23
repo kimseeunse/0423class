@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fresh Locker</title>
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Toss-style: Top scroll progress bar -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Global Navigation Bar -->
+  <nav class="gnb" id="gnb" data-visible="true">
+    <div class="gnb-inner">
+      <a href="#section-1" class="gnb-brand">● Fresh Locker</a>
+
+      <ul class="gnb-menu">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Archive</a></li>
+        <li><a href="#">Event</a></li>
+        <li><a href="#">Store</a></li>
+      </ul>
+
+      <div class="gnb-actions">
+        <a href="#" class="gnb-link">Support</a>
+        <a href="#" class="gnb-link">Register</a>
+        <a href="#" class="gnb-btn-login">Log in</a>
+      </div>
+
+      <button class="gnb-hamburger" id="hamburger" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu overlay -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Archive</a></li>
+      <li><a href="#">Event</a></li>
+      <li><a href="#">Store</a></li>
+      <li><a href="#">Support</a></li>
+      <li><a href="#">Register</a></li>
+      <li><a href="#">Log in</a></li>
+    </ul>
+  </div>
+
+  <!-- Toss-style: Section indicator dots (right side) -->
+  <nav class="section-dots" id="sectionDots" aria-label="섹션 인디케이터">
+    <a href="#section-1" class="dot active" data-section="1"><span class="dot-label">Hero</span></a>
+    <a href="#section-2" class="dot" data-section="2"><span class="dot-label">Farm to Table</span></a>
+    <a href="#section-3" class="dot" data-section="3"><span class="dot-label">How it Works</span></a>
+    <a href="#section-4" class="dot" data-section="4"><span class="dot-label">Freshness</span></a>
+    <a href="#section-5" class="dot" data-section="5"><span class="dot-label">Tracker</span></a>
+    <a href="#section-6" class="dot" data-section="6"><span class="dot-label">Greens</span></a>
+  </nav>
+
+  <!-- Snap scroll wrapper -->
+  <main class="snap-wrapper">
+
+    <!-- ===== Section 1 : Hero ===== -->
+    <section class="section section-1" id="section-1">
+      <div class="section-inner">
+        <h1 class="heading-xl reveal-words">Fresh Locker Service</h1>
+        <p class="subheading reveal-words" data-delay="300">퇴근길, 로비에서 만나는 갓 수확한 신선함</p>
+      </div>
+
+      <div class="section-inner section-1-cta-wrap">
+        <a href="#" class="btn-cta magnetic fade-in" data-delay="600">
+          <span class="btn-cta-label">첫주문 0원 혜택받기</span>
+          <span class="btn-arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- ===== Section 2 : Farm to Table ===== -->
+    <section class="section section-2" id="section-2">
+      <div class="section-inner">
+        <h2 class="heading-xl reveal-words">Farm to Table</h2>
+        <p class="subheading reveal-words" data-delay="300">원스텝 유통으로 고품질의 스마트팜 농산물을 합리적 가격에 제공해요.</p>
+      </div>
+    </section>
+
+    <!-- ===== Section 3 : How it Works (Carousel) ===== -->
+    <section class="section section-3" id="section-3">
+      <div class="section-inner">
+        <h2 class="heading-xl reveal-words">How it Works</h2>
+
+        <div class="carousel fade-in zoom-in" data-delay="400">
+          <button class="carousel-btn carousel-prev" id="carouselPrev" aria-label="이전 단계">&lt;</button>
+
+          <div class="carousel-viewport">
+            <div class="carousel-track" id="carouselTrack">
+              <article class="step-card" style="--bg-image: url('images/Section3_1.jpeg')">
+                <div class="step-content">
+                  <h3 class="step-title">Step1. 탐색</h3>
+                  <p class="step-desc">구매하고 싶은 농산물을 골라보세요.</p>
+                </div>
+              </article>
+              <article class="step-card" style="--bg-image: url('images/Section3_2.jpeg')">
+                <div class="step-content">
+                  <h3 class="step-title">Step2. 3D 확인</h3>
+                  <p class="step-desc">디지털 트윈 기술로 온라인에서도<br> 농산물의 신선도를 직접 판별할 수 있습니다.</p>
+                </div>
+              </article>
+              <article class="step-card" style="--bg-image: url('images/Section3_3.jpeg')">
+                <div class="step-content">
+                  <h3 class="step-title">Step3. 맞춤 손질</h3>
+                  <p class="step-desc">간편한 맞춤 손질 선택으로 퇴근 후 가사 노동시간을 줄입니다.</p>
+                </div>
+              </article>
+              <article class="step-card" style="--bg-image: url('images/Section3_4.jpeg')">
+                <div class="step-content">
+                  <h3 class="step-title">Step4. 퇴근길 픽업</h3>
+                  <p class="step-desc">퇴근 동선내에 있는 프레시 락커에서 <br>신선하게, 간편하게 수령합니다.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <button class="carousel-btn carousel-next" id="carouselNext" aria-label="다음 단계">&gt;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Section 4 : Verified Freshness ===== -->
+    <section class="section section-4" id="section-4">
+      <div class="section-inner">
+        <h2 class="heading-xl reveal-words">Verified Freshness</h2>
+        <p class="subheading reveal-words" data-delay="300">두 눈으로 직접 확인하는 신선함.</p>
+      </div>
+
+      <div class="comparison-wrap fade-in zoom-in" data-delay="400">
+        <!-- 박스 1: 세포 팽창도 (Turgor) -->
+        <div class="comparison-box" data-slider>
+          <img class="comp-before" src="images/Section4_1.png" alt="타 서비스 세포 팽창도">
+          <img class="comp-after"  src="images/Section4_2.png"  alt="우리 서비스 세포 팽창도">
+          <div class="comp-divider">
+            <button class="comp-handle" aria-label="비교 슬라이더"></button>
+          </div>
+        </div>
+
+        <!-- 박스 2: 당도 (Brix) -->
+        <div class="comparison-box" data-slider>
+          <img class="comp-before" src="images/Section4_3.png" alt="타 서비스 당도">
+          <img class="comp-after"  src="images/Section4_4.png"  alt="우리 서비스 당도">
+          <div class="comp-divider">
+            <button class="comp-handle" aria-label="비교 슬라이더"></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Section 5 : Live Logistics Tracker ===== -->
+    <section class="section section-5" id="section-5">
+      <div class="section-inner">
+        <h2 class="heading-xl reveal-words">Live Logistics Tracker</h2>
+        <p class="subheading reveal-words" data-delay="300">절감한 유통 마진 합계와 탄소 절감량을 실시간 유통 리포트로 보여줘요!</p>
+
+        <div class="logistics-grid fade-in stagger-children" data-delay="400">
+          <div class="logistics-col logistics-col-left">
+            <div class="logistics-img zoom-in" style="--bg-image: url('images/logistics-1.jpg')"></div>
+            <div class="logistics-img zoom-in" style="--bg-image: url('images/logistics-2.jpg')"></div>
+          </div>
+          <div class="logistics-col logistics-col-right">
+            <div class="logistics-img zoom-in" style="--bg-image: url('images/logistics-3.jpg')"></div>
+            <div class="logistics-img zoom-in" style="--bg-image: url('images/logistics-4.jpg')"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Section 6 : Better Greens, Better Life ===== -->
+    <section class="section section-6" id="section-6">
+      <div class="section-inner">
+        <h2 class="heading-xl reveal-words">Better Greens, Better Life</h2>
+        <p class="subheading reveal-words" data-delay="300">00은 더 행복한 농산물 소비 문화를 만들어갑니다</p>
+      </div>
+
+      <div class="gallery fade-in stagger-children" id="gallery" data-delay="400">
+        <div class="gallery-item" style="--bg-image: url('images/gallery-1.jpg')"></div>
+        <div class="gallery-item" style="--bg-image: url('images/gallery-2.jpg')"></div>
+        <div class="gallery-item" style="--bg-image: url('images/gallery-3.jpg')"></div>
+        <div class="gallery-item" style="--bg-image: url('images/gallery-4.jpg')"></div>
+        <div class="gallery-item" style="--bg-image: url('images/gallery-5.jpg')"></div>
+        <div class="gallery-item" style="--bg-image: url('images/gallery-6.jpg')"></div>
+        <div class="gallery-item" style="--bg-image: url('images/gallery-7.jpg')"></div>
+      </div>
+
+      <p class="review-text fade-in" data-delay="600">
+        사용자 리뷰: "손질된 채소라니, 퇴근 후 삶의 질이 달라졌어요"와 같은 3040 타겟의 실제 페인 포인트 해결 후기 보여주기
+      </p>
+
+      <div class="counter fade-in" data-delay="700">
+        <div class="counter-display">
+          <span class="counter-number" id="counterValue">249,041</span>
+          <span class="counter-unit">kg CO₂eq</span>
+        </div>
+        <p class="counter-label">우리 서비스를 통해 오늘 절감된 탄소배출량</p>
+      </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-top">
+          <div class="footer-info">
+            <p class="footer-company">(주)Fresh Locker</p>
+            <p>대표: 전국이장님들</p>
+            <p>04049 서울특별시 마포구 와우산로 49, 315호</p>
+            <p>고객센터: 04066 서울 마포구 와우산로 94</p>
+            <div class="footer-links">
+              <a href="#">서비스 이용약관</a>
+              <span class="footer-divider">|</span>
+              <a href="#">개인정보 처리방침</a>
+            </div>
+          </div>
+
+          <div class="footer-actions">
+            <a href="#" class="btn-install magnetic">앱 설치하기</a>
+
+            <div class="footer-social">
+              <a href="#" aria-label="네이버" class="social-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M16.273 12.845 7.376 0H0v24h7.726V11.156L16.624 24H24V0h-7.727v12.845Z"/>
+                </svg>
+              </a>
+              <a href="#" aria-label="인스타그램" class="social-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <button class="btn-top" id="btnTop" aria-label="맨 위로 이동">↑</button>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
